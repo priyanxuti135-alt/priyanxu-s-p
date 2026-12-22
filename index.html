@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Priyanxu's Portfolio</title>
+  <meta name="description" content="Portfolio of Priyanshu Tiwari — Web Designer, Videographer and Creative Designer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bgfx" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas id="net" aria-hidden="true"></canvas><div class="spot" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="loader-aura"></div>
+    <div class="mini-laptop">
+      <div class="anime-badge"><span></span></div>
+      <div class="lap-screen">
+        <div class="screen-bar"><b></b><b></b><b></b><small>PT_OS</small></div>
+        <div class="typing-zone">
+          <p class="mono white">WELCOME SEQUENCE</p>
+          <h1 id="typeWelcome"></h1>
+          <p id="loadText" class="loader-line">opening digital lab...</p>
+          <div class="loader-progress"><span id="loadBar"></span></div>
+          <strong id="loadCount">0%</strong>
+        </div>
+      </div>
+      <div class="lap-base">
+        <div class="keys">
+          <em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
+          <em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
+          <em></em><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">PT</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#kashicore">Kashicore</a><a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text reveal">
+        <p class="mono">FOUNDER OF KASHICORE AGENCY</p>
+        <h1>Hey, I'm <span>Priyanshu</span></h1>
+        <p class="role">I create <b id="role">futuristic websites</b></p>
+        <p class="lead">Web developer, accountant and creative. I build websites, keep the numbers clean, and market events through Kashicore.</p>
+        <div class="buttons">
+          <a class="btn main" href="#work">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art reveal" id="tiltHero">
+        <div class="glow-ring"></div><b class="sticker s1">ships websites 🚀</b><b class="sticker s2">balances books 📊</b><b class="sticker s3">markets events 📣</b>
+        <img src="assets/chibi-coffee.webp" alt="Chibi Priyanshu working on laptop" />
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div><span>Kashicore Agency</span><i>✦</i><span>Event marketing that hits</span><i>✦</i><span>Websites that slap</span><i>✦</i><span>Books that balance</span><i>✦</i><span>Kashicore Agency</span><i>✦</i><span>Event marketing that hits</span><i>✦</i><span>Websites that slap</span><i>✦</i><span>Books that balance</span><i>✦</i><span>Kashicore Agency</span><i>✦</i><span>Event marketing that hits</span><i>✦</i><span>Websites that slap</span><i>✦</i><span>Books that balance</span><i>✦</i><span>Kashicore Agency</span><i>✦</i><span>Event marketing that hits</span><i>✦</i><span>Websites that slap</span><i>✦</i><span>Books that balance</span><i>✦</i></div></div>
+
+    <section class="kc section" id="kashicore">
+      <p class="founder">Priyanxu, founder of</p>
+      <h2 class="kc-giant">KASHICORE</h2>
+      <p class="kc-lead">My Varanasi-based social media and PR studio: strategy, content, creators, PR and video for brands and events across India.</p>
+      <div class="bento">
+        <article class="tile big reveal"><h3>Event marketing</h3><p>Influencer campaigns, promotion, PR and video coverage (yes, drones too) so your event gets seen.</p></article>
+        <article class="tile reveal"><h3>Web development</h3><p>Event pages and business websites that look sharp on every phone.</p></article>
+        <article class="tile reveal"><h3>Accounts</h3><p>Budgets, expense tracking and clean records. Main character energy, zero messy sheets.</p></article>
+      </div>
+      <h3 class="sub">Work that moved numbers</h3>
+      <div id="events" class="events"></div>
+      <p>Trusted by Swiggy, Hotel Vansh, Yuvraj Foundation and Hotel Ganga Kaveri</p>
+      <div class="logos"><img src="https://kashicore.in/client-logos/1.png" alt="Kashi Core client logo" loading="lazy"><img src="https://kashicore.in/client-logos/2.jpeg" alt="Kashi Core client logo" loading="lazy"><img src="https://kashicore.in/client-logos/3.png" alt="Kashi Core client logo" loading="lazy"></div>
+      <a class="btn main" href="https://wa.me/919616090989?text=Hi%20Kashicore%2C%20I%20want%20to%20market%20my%20event" target="_blank" rel="noreferrer">Let’s market your event</a> <a class="btn" href="https://kashicore.in/" target="_blank" rel="noreferrer">Visit kashicore.in</a>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="title reveal">
+        <p class="mono">PROJECT SHOWCASE</p>
+        <h2>My Website Projects</h2>
+        <p>Sites I’ve designed and built. Hover one and watch it pop.</p>
+      </div>
+      <div class="projects">
+        <article class="project reveal"><div class="browser"><div class="dots"><span></span><span></span><span></span><small>khushikiudaan.com</small></div><a class="screen blue live" href="https://www.khushikiudaan.com/" target="_blank" rel="noreferrer" aria-label="Open Khushi Ki Udaan"><span>Khushi Ki Udaan</span><iframe src="https://www.khushikiudaan.com/" title="Khushi Ki Udaan preview" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin"></iframe></a></div><h3>Khushi Ki Udaan</h3><p>Responsive NGO website with modern layout and sections.</p><a href="https://www.khushikiudaan.com/" target="_blank" rel="noreferrer">Live Preview →</a></article>
+        <article class="project reveal"><div class="browser"><div class="dots"><span></span><span></span><span></span><small>pccls1.com</small></div><a class="screen purple live" href="https://pccls1.com/" target="_blank" rel="noreferrer" aria-label="Open PCCL S1"><span>PCCL S1</span><iframe src="https://pccls1.com/" title="PCCL S1 preview" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin"></iframe></a></div><h3>PCCL S1 Website</h3><p>A mobile-friendly website I designed and built.</p><a href="https://pccls1.com/" target="_blank" rel="noreferrer">Live Preview →</a></article>
+        <article class="project reveal"><div class="browser"><div class="dots"><span></span><span></span><span></span><small>motion.studio</small></div><div class="screen cyan"><h3>Motion Work</h3><p>Reels • Edits • Graphics</p></div></div><h3>Video & Motion Showcase</h3><p>A place to show edits, reels, thumbnails and motion graphics.</p><a href="https://www.instagram.com/kashicoreofficial/" target="_blank" rel="noreferrer">View Work →</a></article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="title reveal"><p class="mono">SKILL STACK</p><h2>Design. Develop. Animate.</h2></div>
+      <div class="chips reveal"><span>Accounting</span><span>Event Marketing</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Python</span><span>Open AI</span><span>Canva</span><span>Capcut</span><span>After Effects</span></div>
+    </section>
+
+    <section class="motion section">
+      <div class="motion-card reveal"><img src="assets/chibi-laptop.webp" alt="Chibi using laptop" /><div><p class="mono">MOTION GRAPHICS</p><h2>Motion with a little drip.</h2><p>Reels, edits and animations that make people stop scrolling.</p></div></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="title reveal"><p class="mono">CONNECT</p><h2>Let's build something cool.</h2></div>
+      <div class="socials reveal"><a href="mailto:priyanxuti135@gmail.com">Email</a><a href="https://www.instagram.com/priyaaanxu/" target="_blank" rel="noreferrer">Instagram</a><a href="https://github.com/priyanxuti135-alt" target="_blank" rel="noreferrer">GitHub</a><a href="https://wa.me/919616090989" target="_blank" rel="noreferrer">WhatsApp</a></div>
+    </section>
+  </main>
+
+  <div class="mobile-socials" aria-label="Quick contact"><a href="https://www.instagram.com/priyaaanxu/" target="_blank" rel="noreferrer">IG</a><a href="https://github.com/priyanxuti135-alt" target="_blank" rel="noreferrer">GH</a><a href="https://wa.me/919616090989" target="_blank" rel="noreferrer">WA</a></div>
+  <footer class="site-credit"><span>Designed & Developed by</span><b>priyanxu</b><span>Founder of Kashicore</span><small>© 2026 All Rights Reserved</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
